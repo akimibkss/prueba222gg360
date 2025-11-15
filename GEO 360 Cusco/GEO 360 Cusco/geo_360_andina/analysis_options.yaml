@@ -1,0 +1,32 @@
+linter:
+  rules:
+    - avoid_print
+    - prefer_const_constructors
+    - lines_longer_than_80_chars
+    - unnecessary_new
+    - use_key_in_widget_constructors
+    - prefer_final_fields
+    - always_declare_return_types
+    - annotate_overrides
+    - prefer_single_quotes
+    - avoid_types_on_closure_parameters
+    - unnecessary_this
+    - prefer_is_empty
+    - prefer_contains
+    - avoid_renaming_method_parameters
+    - public_member_api_docs: false
+    - sort_pub_dependencies: true
+
+analyzer:
+  errors:
+    unused_import: warning
+    dead_code: warning
+    missing_return: error
+    invalid_annotation_target: error
+    unnecessary_getters_setters: warning
+    unnecessary_lambdas: warning
+    prefer_final_locals: warning
+    prefer_const_constructors_in_immutables: warning
+    prefer_const_declarations: warning
+    prefer_single_quotes: warning
+    unnecessary_this: warning
